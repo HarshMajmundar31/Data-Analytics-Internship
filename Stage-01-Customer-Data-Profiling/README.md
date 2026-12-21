@@ -169,8 +169,12 @@ Customer segmentation was performed using median-based purchase frequency and an
 
 ### Segmentation Criteria
 
-- High Frequency: At least 3 annual transactions.
-- High Value: Annual spending of at least INR 1,017.92.
+- **High Frequency:** At least 3 annual transactions.
+- **High Value:** Annual spending of at least INR 1,017.93.
+
+The segmentation thresholds are based on the median purchase
+frequency (3 transactions) and median annual spending
+(INR 1,017.925).
 
 | Customer Segment | Customers | Customer Share |
 |---|---:|---:|

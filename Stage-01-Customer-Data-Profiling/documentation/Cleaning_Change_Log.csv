@@ -1,0 +1,10 @@
+Rule_ID,Column,Issue,Cleaning_Decision,Reason,Before,After
+R01,All columns,Duplicate transactions,Removed exact duplicate rows,Prevent double-counting of purchases,120,0
+R02,Location,Inconsistent capitalisation and spaces,Standardised location categories,Ensure correct grouping of customers,50,0
+R03,Age,Missing demographic values,Recovered known values from the same customer,Avoid guessing customer demographics,60,4
+R04,Gender,Missing demographic values,Recovered known values from the same customer,Avoid guessing customer demographics,40,4
+R05,Gender,Unresolved missing values,Replaced missing values with Unknown,Avoid assigning an unverified gender,4,0
+R06,Age,Unresolved missing ages,Retained missing values,Avoid inventing customer ages,4,4
+R07,Quantity_Kg,Negative purchase quantities,Corrected confirmed sign errors,Recorded purchase value and price support the correction,30,0
+R08,"Purchase_Date, Age, Quantity_Kg",Data type requirements,Converted dates and integer columns,Enable accurate date and numeric analysis,CSV-inferred types,Date and integer types
+R09,Purchase_Value,Arithmetic consistency,Validated purchase values without overwriting,Ensure quantity multiplied by price equals recorded value,0,0

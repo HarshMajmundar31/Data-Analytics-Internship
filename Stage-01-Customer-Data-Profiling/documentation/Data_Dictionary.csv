@@ -1,0 +1,19 @@
+Column_Name,Data_Type,Description,Cleaning_Rule_or_Derivation
+Transaction_ID,String,Unique transaction ID,R01: Exact duplicates removed
+Customer_ID,String,Unique customer ID,Validated and used for aggregation
+Age,Nullable Integer,Customer or contact age,"R03, R06, R08: Recover where possible; retain unknown"
+Gender,String,Customer or contact gender,"R04, R05: Recover or assign Unknown"
+Location,String,"Rural, Semi-Urban or Urban",R02: Standardised categories
+Customer_Type,String,"Household, Retailer or Restaurant",Validated categories
+Purchase_Date,Date,Transaction date,R08: Converted to datetime
+Product,String,Agricultural product name,Validated categories
+Quantity_Kg,Integer,Purchase quantity in kilograms,"R07, R08: Corrected confirmed sign errors"
+Unit_Price,Float,Price per kilogram in INR,Validated positive value
+Purchase_Value,Float,Transaction value in INR,R09: Validated quantity multiplied by price
+Purchase_Frequency,Integer,Annual transaction count,Count of unique transactions per customer
+Total_Spending,Float,Annual spending in INR,Sum of purchase values per customer
+First_Purchase,Date,First recorded purchase,Minimum purchase date
+Last_Purchase,Date,Latest recorded purchase,Maximum purchase date
+Average_Purchase_Value,Float,Average transaction value,Total spending divided by purchase frequency
+Age_Group,String,Customer age category,Age binning; missing ages labelled Unknown
+Segment,String,Customer purchasing segment,Median-based frequency and spending thresholds

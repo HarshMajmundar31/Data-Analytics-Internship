@@ -1,0 +1,18 @@
+Validation_Check,Result
+Minimum 10000 transactions,PASS
+Unique transaction IDs,PASS
+Customer IDs present,PASS
+"Positive quantity, price and amount",PASS
+Valid customer ages,PASS
+Valid gender and location,PASS
+Valid product and customer type,PASS
+Valid purchase dates,PASS
+Purchase value accuracy,PASS
+Consistent customer Age,PASS
+Consistent customer Gender,PASS
+Consistent customer Location,PASS
+Consistent customer Customer_Type,PASS
+Unique customer records,PASS
+All transactions reconciled,PASS
+Total spending reconciled,PASS
+All customers segmented,PASS
